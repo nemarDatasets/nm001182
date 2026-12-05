@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yan, Yujie": {},
+    "Xu, Xiran": {},
+    "Zhu, Haolin": {},
+    "Li, Songyi": {},
+    "Wang, Bo": {},
+    "Wu, Xihong": {},
+    "Chen, Jing": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14887886",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001182",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001182",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.23 GB (33 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A multi-speaker auditory EEG dataset recorded with simultaneous scalp-EEG and ear-EEG using a non-block design with four speakers. It contains 32 BioSemi BDF recordings from 16 subject labels, about 20.9 hours in total, sampled at 1000 Hz. It is a signal-identical BIDS conversion of the Zenodo release and is linked to work accepted at INTERSPEECH 2025.",
+  "methods_description": "EEG was recorded with a BioSemi system at 1000 Hz, with scalp-EEG and ear-EEG in a non-block design. The BDF files were copied unmodified into BIDS, with only the header date, patient and recording fields anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "ear-EEG"
+    },
+    {
+      "term": "scalp EEG"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "multi-speaker"
+    },
+    {
+      "term": "speech perception"
+    }
+  ],
+  "source_hash": "56fcc27512fb69f29d19847ea5b3f8a1d2c767febbc5f775fa044314d53aea6a"
+}
