@@ -1,0 +1,26 @@
+{
+  "Name": "Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yan, Yujie",
+    "Xu, Xiran",
+    "Zhu, Haolin",
+    "Li, Songyi",
+    "Wang, Bo",
+    "Wu, Xihong",
+    "Chen, Jing"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14887886",
+      "URL": "https://zenodo.org/records/14887886"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/14887886"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
