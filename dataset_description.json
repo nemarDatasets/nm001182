@@ -24,7 +24,7 @@
     "https://doi.org/10.5281/zenodo.14887886",
     "https://github.com/shirleyyan0120/BDandNBDcode-IS25"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite Yan et al. (2025, Interspeech 2025, https://doi.org/10.21437/Interspeech.2025-85) and the Zenodo dataset (https://doi.org/10.5281/zenodo.14887886).",
   "EthicsApprovals": [
     "The study design followed ethical guidelines and was approved by the Peking University Institutional Review Board."

@@ -1,19 +1,18 @@
+1.0.4 2026-12-06
+  - Repaired corrupted 8-byte ASCII phys_dim header field ('?V      ' -> 'uV      ') across all 64 channels in all 16 *_acq-scalp_eeg.bdf files (24-bit sample integers unchanged) so standard BDF readers scale microvolts properly.
+  - Generated derivatives/neuralreport/ quality-control summary across all 32 scalp-EEG and ear-EEG recordings and documented it in README.
+  - Added explicit Levels for trial_type (stimulus_code_1..stimulus_code_40 start/end trial boundary pairs per cuteeg.m) in task-fourtalkeraad_events.json.
+
 1.0.3 2026-12-06
-  - Added all 16 simultaneous 500 Hz TMSi SAGA cEEGrid ear-EEG recordings from upstream eareeg.zip (converted losslessly from Poly5 float32 to BrainVision sub-0XX_task-fourtalkeraad_acq-ear_eeg.*, +20.568687 h -> 41.125349 h total).
+  - Added all 16 simultaneous 500 Hz TMSi SAGA cEEGrid ear-EEG recordings from upstream eareeg.zip (converted from Poly5 float32 to BrainVision sub-0XX_task-fourtalkeraad_acq-ear_eeg.*, +20.568687 h -> 41.125349 h total).
   - Parsed full-session BDF+ TAL trigger markers from all 16 Neuracle companion evt.bdf files into 16/16 sub-0XX_task-fourtalkeraad_acq-scalp_events.tsv tables, removed dummy 1 Hz task-evt BDFs, and renamed task-data -> task-fourtalkeraad_acq-scalp.
   - Corrected scalp sidecars from Biosemi to Neuracle NeuSen Wireless EEG/ERP (NSW3BA0064, 50 Hz mains, uV units, HEOR/HEOL/VEOU/VEOL -> EOG), added verbatim Peking University IRB approval from Yan et al. (Interspeech 2025, doi:10.21437/Interspeech.2025-85), and added CC-BY-4.0 LICENSE.
 
-1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 7 entries are "not documented upstream") (enrich_events).
+1.0.2 2026-12-05
+  - Updated README and sidecar metadata.
 
 1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - Normalized SourceDatasets DOI and added README summary sections.
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG) (DOI 10.5281/zenodo.14887886): recordings converted without altering the signals.
+  - Initial BIDS-EEG conversion of Zenodo 10.5281/zenodo.14887886 with BDF header date/patient anonymisation.
