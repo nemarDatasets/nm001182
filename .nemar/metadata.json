@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG)",
-  "description": "A multi-speaker auditory EEG dataset recorded with simultaneous scalp-EEG and ear-EEG using a non-block design with four speakers. It comprises 32 BDF recordings from 16 subject labels, about 20.9 hours in total, sampled at 1000 Hz on a Biosemi system. The data are a signal-identical BIDS conversion of the Zenodo release and are associated with an INTERSPEECH 2025 paper.",
-  "methods_description": "EEG was recorded with a Biosemi system at 1000 Hz, using scalp electrodes and ear-EEG. The BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "description": "Simultaneous 64-channel scalp-EEG and 20-channel cEEGrid ear-EEG recordings from 16 native Mandarin-speaking participants performing a four-talker spatial auditory attention decoding task. Each participant completed 40 randomized (non-block design) 60-second trials, attending to one of four speaker directions (-90°, -30°, +30°, +90° azimuth). The dataset supports investigation of how experimental design affects auditory attention decoding performance and evaluation of ear-EEG for attention decoding.",
+  "methods_description": "Scalp-EEG was recorded at 1000 Hz with a Neuracle NeuSen Wireless system (59 EEG, 4 EOG, 1 ECG channels). Ear-EEG was recorded simultaneously at 500 Hz with a TMSi SAGA amplifier and two 10-electrode cEEGrids. Participants listened to Mandarin speech streams from the novel Twenty Thousand Leagues under the Sea, presented from four azimuth directions in randomized 60-second trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,16 +23,21 @@
       "term": "ear-EEG"
     },
     {
-      "term": "scalp EEG"
+      "term": "cEEGrid"
     },
     {
-      "term": "auditory attention"
+      "term": "auditory attention decoding"
     },
     {
-      "term": "multi-speaker"
+      "term": "selective attention"
     },
     {
-      "term": "speech perception"
+      "term": "non-block design"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -45,6 +50,16 @@
       "identifier": "10.21437/Interspeech.2025-85",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001182",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001182",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -53,13 +68,22 @@
     "eeg"
   ],
   "sizes": [
-    "13.23 GB (33 files)"
+    "20.41 GB (49 files)"
   ],
   "formats": [
     ".bdf",
+    ".eeg",
     ".json",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yml"
   ],
-  "source_hash": "8549c4303d071d31f932e5835ca5e07f01630ff949860edec98ce1b05550e89c"
+  "funding_references": [
+    {
+      "funder_name": "STI 2030—Major Projects",
+      "award_number": "2021ZD0201500"
+    }
+  ],
+  "source_hash": "7bf683afd249a1b799fada55a02d212c1441b573a967952a48f2059dd4e364af"
 }
