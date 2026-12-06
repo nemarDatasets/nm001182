@@ -1,3 +1,6 @@
+1.0.5 2026-12-06
+  - Listed the exact 4 derivatives/neuralreport/ filenames (README.md, dataset_description.json, report.html, summary.json) in README.
+
 1.0.4 2026-12-06
   - Repaired corrupted 8-byte ASCII phys_dim header field ('?V      ' -> 'uV      ') across all 64 channels in all 16 *_acq-scalp_eeg.bdf files (24-bit sample integers unchanged) so standard BDF readers scale microvolts properly.
   - Generated derivatives/neuralreport/ quality-control summary across all 32 scalp-EEG and ear-EEG recordings and documented it in README.
