@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG)",
-  "description": "Simultaneous 64-channel scalp-EEG and 20-channel cEEGrid ear-EEG recordings from 16 native Mandarin-speaking participants performing a four-talker spatial auditory attention decoding task. Each participant completed 40 randomized (non-block design) 60-second trials, attending to one of four speaker directions (-90°, -30°, +30°, +90° azimuth). The dataset supports investigation of how experimental design affects auditory attention decoding performance and evaluation of ear-EEG for attention decoding.",
-  "methods_description": "Scalp-EEG was recorded at 1000 Hz with a Neuracle NeuSen Wireless system (59 EEG, 4 EOG, 1 ECG channels). Ear-EEG was recorded simultaneously at 500 Hz with a TMSi SAGA amplifier and two 10-electrode cEEGrids. Participants listened to Mandarin speech streams from the novel Twenty Thousand Leagues under the Sea, presented from four azimuth directions in randomized 60-second trials.",
+  "description": "Simultaneous 64-channel scalp EEG and 20-channel cEEGrid around-ear EEG recorded from 16 native Mandarin-speaking students performing a four-talker spatial auditory attention decoding task. Each participant completed 40 randomized (non-block design) 60-second trials, attending to one of four speaker directions (-90°, -30°, +30°, +90° azimuth) presented as Mandarin audiobook streams. The dataset supports research on auditory attention decoding and on how experimental design affects decoding performance.",
+  "methods_description": "Scalp EEG was recorded at 1000 Hz with a Neuracle NeuSen Wireless system (59 EEG, 4 EOG, 1 ECG channels). Ear EEG was recorded at 500 Hz with a TMSi SAGA amplifier and two 10-electrode cEEGrids. Participants completed 40 randomized 60-second trials, with 10 trials per target direction.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,15 +29,15 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
-    },
-    {
       "term": "non-block design"
     },
     {
-      "term": "Attention",
+      "term": "speech perception"
+    },
+    {
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -62,28 +62,30 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "20.41 GB (49 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
   "funding_references": [
     {
       "funder_name": "STI 2030—Major Projects",
       "award_number": "2021ZD0201500"
     }
   ],
-  "source_hash": "7bf683afd249a1b799fada55a02d212c1441b573a967952a48f2059dd4e364af"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "33.64 GB (65 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "0d35c348b56ae6d73717c19f9846352d301a9aa48c7cb40fe18bf708dad76062"
 }
