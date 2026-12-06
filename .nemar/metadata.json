@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Four-speaker EEG dataset (Non-Block Design with scalp-EEG and ear-EEG)",
-  "description": "Simultaneous 64-channel scalp EEG and 20-channel cEEGrid around-ear EEG recorded from 16 native Mandarin-speaking university students performing a four-talker spatial auditory attention decoding task. Each participant completed 40 randomized (non-block design) 60-second trials, attending to one of four speaker directions (-90°, -30°, +30°, +90° azimuth) presenting Mandarin speech streams. The dataset supports research on auditory attention decoding and on how experimental design affects decoding performance.",
-  "methods_description": "Scalp EEG was recorded with a Neuracle NeuSen Wireless system (59 EEG, 4 EOG, 1 ECG channels, 1000 Hz). Ear EEG was recorded simultaneously with a TMSi SAGA amplifier and two 10-electrode cEEGrids (500 Hz). Each participant completed 40 randomized 60-second trials, 10 per target direction, with Mandarin speech streams from Twenty Thousand Leagues under the Sea.",
+  "description": "A BIDS-formatted dataset of simultaneous 64-channel scalp EEG and 20-channel cEEGrid around-ear EEG from 16 native Mandarin-speaking adults performing a four-talker spatial auditory attention decoding task. Each participant completed 40 randomized (non-block design) 60-second trials, attending to one of four speaker directions (-90°, -30°, +30°, +90° azimuth). The dataset supports research on auditory attention decoding and on how experimental design affects decoding performance.",
+  "methods_description": "Scalp EEG was recorded at 1000 Hz with a Neuracle NeuSen Wireless system (59 EEG, 4 EOG, 1 ECG channel). Ear EEG was recorded at 500 Hz with a TMSi SAGA amplifier and two 10-electrode cEEGrids. Participants attended to Mandarin speech streams (Twenty Thousand Leagues under the Sea) from four spatial directions in 40 randomized 60-second trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,15 +29,15 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
+      "term": "spatial attention"
     },
     {
       "term": "non-block design"
     },
     {
-      "term": "Attention",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -87,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0e4abc5a2c1f0040cd17c993a8d5e6206e3264bbbc7b5d7607ab2be63bf6757b"
+  "source_hash": "8f86c24f615e880c1a99df7290bf38f6f8c5ddc9f4eac2fa655468663fcbc874"
 }
