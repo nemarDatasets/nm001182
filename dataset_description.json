@@ -4,23 +4,32 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Yan, Yujie",
-    "Xu, Xiran",
-    "Zhu, Haolin",
-    "Li, Songyi",
-    "Wang, Bo",
-    "Wu, Xihong",
-    "Chen, Jing"
+    "Yujie Yan",
+    "Xiran Xu",
+    "Haolin Zhu",
+    "Songyi Li",
+    "Bo Wang",
+    "Xihong Wu",
+    "Jing Chen"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.14887886",
-      "URL": "https://zenodo.org/records/14887886"
+      "URL": "https://doi.org/10.5281/zenodo.14887886",
+      "Version": "v1"
     }
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/14887886"
+    "https://doi.org/10.21437/Interspeech.2025-85",
+    "https://doi.org/10.5281/zenodo.14887886",
+    "https://github.com/shirleyyan0120/BDandNBDcode-IS25"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite Yan et al. (2025, Interspeech 2025, https://doi.org/10.21437/Interspeech.2025-85) and the Zenodo dataset (https://doi.org/10.5281/zenodo.14887886).",
+  "EthicsApprovals": [
+    "The study design followed ethical guidelines and was approved by the Peking University Institutional Review Board."
+  ],
+  "Funding": [
+    "STI 2030—Major Projects (No. 2021ZD0201500)"
+  ]
 }

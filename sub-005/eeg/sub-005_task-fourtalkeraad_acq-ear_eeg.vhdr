@@ -1,0 +1,77 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-005_task-fourtalkeraad_acq-ear_eeg.eeg
+MarkerFile=sub-005_task-fourtalkeraad_acq-ear_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=52
+; Sampling interval in microseconds
+SamplingInterval=2000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=UNI 01,,1,µV
+Ch2=UNI 02,,1,µV
+Ch3=UNI 03,,1,µV
+Ch4=UNI 04,,1,µV
+Ch5=UNI 05,,1,µV
+Ch6=UNI 06,,1,µV
+Ch7=UNI 07,,1,µV
+Ch8=UNI 08,,1,µV
+Ch9=UNI 09,,1,µV
+Ch10=UNI 10,,1,µV
+Ch11=UNI 11,,1,µV
+Ch12=UNI 12,,1,µV
+Ch13=UNI 13,,1,µV
+Ch14=UNI 14,,1,µV
+Ch15=UNI 15,,1,µV
+Ch16=UNI 16,,1,µV
+Ch17=UNI 17,,1,µV
+Ch18=UNI 18,,1,µV
+Ch19=UNI 19,,1,µV
+Ch20=UNI 20,,1,µV
+Ch21=UNI 21,,1,µV
+Ch22=UNI 22,,1,µV
+Ch23=UNI 23,,1,µV
+Ch24=UNI 24,,1,µV
+Ch25=UNI 25,,1,µV
+Ch26=UNI 26,,1,µV
+Ch27=UNI 27,,1,µV
+Ch28=UNI 28,,1,µV
+Ch29=UNI 29,,1,µV
+Ch30=UNI 30,,1,µV
+Ch31=UNI 31,,1,µV
+Ch32=UNI 32,,1,µV
+Ch33=BIP 01,,1,µV
+Ch34=BIP 02,,1,µV
+Ch35=BIP 03,,1,µV
+Ch36=BIP 04,,1,µV
+Ch37=AUX 1-1,,1,µV
+Ch38=AUX 1-2,,1,µV
+Ch39=AUX 1-3,,1,µV
+Ch40=AUX 2-1,,1,µV
+Ch41=AUX 2-2,,1,µV
+Ch42=AUX 2-3,,1,µV
+Ch43=AUX 3-1,,1,µV
+Ch44=AUX 3-2,,1,µV
+Ch45=AUX 3-3,,1,µV
+Ch46=SpO2,,1,n/a
+Ch47=PLETH,,1,n/a
+Ch48=HRate,,1,n/a
+Ch49=Stat,,1,n/a
+Ch50=TRIGGERS,,1,n/a
+Ch51=STATUS,,1,n/a
+Ch52=Counter 2power24,,1,n/a
+
+[Comment]
+

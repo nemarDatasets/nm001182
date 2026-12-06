@@ -1,0 +1,61 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds from the start of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (0 indicates impulse trigger marker).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index corresponding to event onset (1000 Hz for acq-scalp, 500 Hz for acq-ear)."
+  },
+  "value": {
+    "Description": "Trigger marker code extracted from Neuracle companion evt.bdf (acq-scalp) or TMSi SAGA TRIGGERS channel (acq-ear).",
+    "Levels": {
+      "1": "Stimulus / story-segment trigger code 1 recorded during the 40-trial four-speaker non-block AAD session",
+      "2": "Stimulus / story-segment trigger code 2 recorded during the 40-trial four-speaker non-block AAD session",
+      "3": "Stimulus / story-segment trigger code 3 recorded during the 40-trial four-speaker non-block AAD session",
+      "4": "Stimulus / story-segment trigger code 4 recorded during the 40-trial four-speaker non-block AAD session",
+      "5": "Stimulus / story-segment trigger code 5 recorded during the 40-trial four-speaker non-block AAD session",
+      "6": "Stimulus / story-segment trigger code 6 recorded during the 40-trial four-speaker non-block AAD session",
+      "7": "Stimulus / story-segment trigger code 7 recorded during the 40-trial four-speaker non-block AAD session",
+      "8": "Stimulus / story-segment trigger code 8 recorded during the 40-trial four-speaker non-block AAD session",
+      "9": "Stimulus / story-segment trigger code 9 recorded during the 40-trial four-speaker non-block AAD session",
+      "10": "Stimulus / story-segment trigger code 10 recorded during the 40-trial four-speaker non-block AAD session",
+      "11": "Stimulus / story-segment trigger code 11 recorded during the 40-trial four-speaker non-block AAD session",
+      "12": "Stimulus / story-segment trigger code 12 recorded during the 40-trial four-speaker non-block AAD session",
+      "13": "Stimulus / story-segment trigger code 13 recorded during the 40-trial four-speaker non-block AAD session",
+      "14": "Stimulus / story-segment trigger code 14 recorded during the 40-trial four-speaker non-block AAD session",
+      "15": "Stimulus / story-segment trigger code 15 recorded during the 40-trial four-speaker non-block AAD session",
+      "16": "Stimulus / story-segment trigger code 16 recorded during the 40-trial four-speaker non-block AAD session",
+      "17": "Stimulus / story-segment trigger code 17 recorded during the 40-trial four-speaker non-block AAD session",
+      "18": "Stimulus / story-segment trigger code 18 recorded during the 40-trial four-speaker non-block AAD session",
+      "19": "Stimulus / story-segment trigger code 19 recorded during the 40-trial four-speaker non-block AAD session",
+      "20": "Stimulus / story-segment trigger code 20 recorded during the 40-trial four-speaker non-block AAD session",
+      "21": "Stimulus / story-segment trigger code 21 recorded during the 40-trial four-speaker non-block AAD session",
+      "22": "Stimulus / story-segment trigger code 22 recorded during the 40-trial four-speaker non-block AAD session",
+      "23": "Stimulus / story-segment trigger code 23 recorded during the 40-trial four-speaker non-block AAD session",
+      "24": "Stimulus / story-segment trigger code 24 recorded during the 40-trial four-speaker non-block AAD session",
+      "25": "Stimulus / story-segment trigger code 25 recorded during the 40-trial four-speaker non-block AAD session",
+      "26": "Stimulus / story-segment trigger code 26 recorded during the 40-trial four-speaker non-block AAD session",
+      "27": "Stimulus / story-segment trigger code 27 recorded during the 40-trial four-speaker non-block AAD session",
+      "28": "Stimulus / story-segment trigger code 28 recorded during the 40-trial four-speaker non-block AAD session",
+      "29": "Stimulus / story-segment trigger code 29 recorded during the 40-trial four-speaker non-block AAD session",
+      "30": "Stimulus / story-segment trigger code 30 recorded during the 40-trial four-speaker non-block AAD session",
+      "31": "Stimulus / story-segment trigger code 31 recorded during the 40-trial four-speaker non-block AAD session",
+      "32": "Stimulus / story-segment trigger code 32 recorded during the 40-trial four-speaker non-block AAD session",
+      "33": "Stimulus / story-segment trigger code 33 recorded during the 40-trial four-speaker non-block AAD session",
+      "34": "Stimulus / story-segment trigger code 34 recorded during the 40-trial four-speaker non-block AAD session",
+      "35": "Stimulus / story-segment trigger code 35 recorded during the 40-trial four-speaker non-block AAD session",
+      "36": "Stimulus / story-segment trigger code 36 recorded during the 40-trial four-speaker non-block AAD session",
+      "37": "Stimulus / story-segment trigger code 37 recorded during the 40-trial four-speaker non-block AAD session",
+      "38": "Stimulus / story-segment trigger code 38 recorded during the 40-trial four-speaker non-block AAD session",
+      "39": "Stimulus / story-segment trigger code 39 recorded during the 40-trial four-speaker non-block AAD session",
+      "40": "Stimulus / story-segment trigger code 40 recorded during the 40-trial four-speaker non-block AAD session"
+    }
+  },
+  "trial_type": {
+    "Description": "Categorical stimulus marker label corresponding to trigger value."
+  }
+}

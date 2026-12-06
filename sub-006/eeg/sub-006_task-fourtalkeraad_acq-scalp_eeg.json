@@ -1,0 +1,22 @@
+{
+  "TaskName": "fourtalkeraad",
+  "Manufacturer": "Neuracle",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4337.999,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Non-block design (NBD) four-speaker spatial auditory attention decoding (AAD) paradigm (40 randomized 60-second trials attending to Mandarin audiobook stories at -90, -30, +30, or +90 degrees azimuth, 10 trials per spatial direction; simultaneous scalp-EEG and cEEGrid ear-EEG).",
+  "ManufacturersModelName": "NeuSen Wireless EEG/ERP (NSW3BA0064)",
+  "CapManufacturer": "Neuracle",
+  "CapManufacturersModelName": "EEGCap64-V3.0"
+}

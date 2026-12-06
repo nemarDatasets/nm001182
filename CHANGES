@@ -1,3 +1,8 @@
+1.0.3 2026-12-06
+  - Added all 16 simultaneous 500 Hz TMSi SAGA cEEGrid ear-EEG recordings from upstream eareeg.zip (converted losslessly from Poly5 float32 to BrainVision sub-0XX_task-fourtalkeraad_acq-ear_eeg.*, +20.568687 h -> 41.125349 h total).
+  - Parsed full-session BDF+ TAL trigger markers from all 16 Neuracle companion evt.bdf files into 16/16 sub-0XX_task-fourtalkeraad_acq-scalp_events.tsv tables, removed dummy 1 Hz task-evt BDFs, and renamed task-data -> task-fourtalkeraad_acq-scalp.
+  - Corrected scalp sidecars from Biosemi to Neuracle NeuSen Wireless EEG/ERP (NSW3BA0064, 50 Hz mains, uV units, HEOR/HEOL/VEOU/VEOL -> EOG), added verbatim Peking University IRB approval from Yan et al. (Interspeech 2025, doi:10.21437/Interspeech.2025-85), and added CC-BY-4.0 LICENSE.
+
 1.0.2 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 7 entries are "not documented upstream") (enrich_events).
 

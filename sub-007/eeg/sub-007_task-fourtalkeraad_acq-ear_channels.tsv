@@ -1,0 +1,53 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+UNI 01	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 01)	500	good	n/a
+UNI 02	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 02)	500	good	n/a
+UNI 03	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 03)	500	good	n/a
+UNI 04	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 04)	500	good	n/a
+UNI 05	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 05)	500	good	n/a
+UNI 06	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 06)	500	good	n/a
+UNI 07	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 07)	500	good	n/a
+UNI 08	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 08)	500	good	n/a
+UNI 09	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 09)	500	good	n/a
+UNI 10	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 10)	500	good	n/a
+UNI 11	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 11)	500	good	n/a
+UNI 12	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 12)	500	good	n/a
+UNI 13	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 13)	500	good	n/a
+UNI 14	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 14)	500	good	n/a
+UNI 15	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 15)	500	good	n/a
+UNI 16	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 16)	500	good	n/a
+UNI 17	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 17)	500	good	n/a
+UNI 18	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 18)	500	good	n/a
+UNI 19	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 19)	500	good	n/a
+UNI 20	EEG	uV	n/a	n/a	Active cEEGrid around-ear EEG electrode (UNI 20)	500	good	n/a
+UNI 21	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 21)	500	good	unconnected (0 uV)
+UNI 22	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 22)	500	good	unconnected (0 uV)
+UNI 23	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 23)	500	good	unconnected (0 uV)
+UNI 24	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 24)	500	good	unconnected (0 uV)
+UNI 25	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 25)	500	good	unconnected (0 uV)
+UNI 26	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 26)	500	good	unconnected (0 uV)
+UNI 27	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 27)	500	good	unconnected (0 uV)
+UNI 28	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 28)	500	good	unconnected (0 uV)
+UNI 29	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 29)	500	good	unconnected (0 uV)
+UNI 30	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 30)	500	good	unconnected (0 uV)
+UNI 31	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 31)	500	good	unconnected (0 uV)
+UNI 32	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (UNI 32)	500	good	unconnected (0 uV)
+BIP 01	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (BIP 01)	500	good	unconnected (0 uV)
+BIP 02	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (BIP 02)	500	good	unconnected (0 uV)
+BIP 03	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (BIP 03)	500	good	unconnected (0 uV)
+BIP 04	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (BIP 04)	500	good	unconnected (0 uV)
+AUX 1-1	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 1-1)	500	good	unconnected (0 uV)
+AUX 1-2	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 1-2)	500	good	unconnected (0 uV)
+AUX 1-3	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 1-3)	500	good	unconnected (0 uV)
+AUX 2-1	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 2-1)	500	good	unconnected (0 uV)
+AUX 2-2	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 2-2)	500	good	unconnected (0 uV)
+AUX 2-3	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 2-3)	500	good	unconnected (0 uV)
+AUX 3-1	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 3-1)	500	good	unconnected (0 uV)
+AUX 3-2	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 3-2)	500	good	unconnected (0 uV)
+AUX 3-3	MISC	uV	n/a	n/a	Unconnected TMSi SAGA unipolar/bipolar/auxiliary channel (AUX 3-3)	500	good	unconnected (0 uV)
+SpO2	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (SpO2)	500	good	n/a
+PLETH	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (PLETH)	500	good	n/a
+HRate	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (HRate)	500	good	n/a
+Stat	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (Stat)	500	good	n/a
+TRIGGERS	TRIG	n/a	n/a	n/a	TMSi SAGA digital trigger input channel	500	good	n/a
+STATUS	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (STATUS)	500	good	n/a
+Counter 2power24	MISC	n/a	n/a	n/a	TMSi SAGA auxiliary/status/counter channel (Counter 2power24)	500	good	n/a

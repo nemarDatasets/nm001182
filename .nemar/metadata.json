@@ -7,13 +7,13 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Yan, Yujie": {},
-    "Xu, Xiran": {},
-    "Zhu, Haolin": {},
-    "Li, Songyi": {},
-    "Wang, Bo": {},
-    "Wu, Xihong": {},
-    "Chen, Jing": {}
+    "Yujie Yan": {},
+    "Xiran Xu": {},
+    "Haolin Zhu": {},
+    "Songyi Li": {},
+    "Bo Wang": {},
+    "Xihong Wu": {},
+    "Jing Chen": {}
   },
   "keywords": [
     {
@@ -42,13 +42,8 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "https://github.com/nemarDatasets/nm001182",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001182",
-      "identifier_type": "URL",
+      "identifier": "10.21437/Interspeech.2025-85",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
